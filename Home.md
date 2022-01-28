@@ -25,9 +25,9 @@ The DesktopDevX supports the AzureSphereDevX Bindings as documented at [AzureSph
 The goal of the DesktopDevX project is to provide a rapid Azure Sphere prototyping experience.
 
 1. DesktopDevX is excellent at application interaction modelling, especially for cloud enabled devices.
-1. You need to think like an embedded developer especially when considering memory allocation.
 1. The development cycle is fast as you don't need to deploy your application to Azure Sphere to develop and test.
 1. The both the source code and application model are identical on the desktop and device when using AzureSphereDevX.
+1. When usined in conjunction with the Azure Sphere RemoteX client library enables remote access to Azure Sphere Hardware.
 1. Application timing will be consistent for desktop and Azure Sphere versions as timing is driven by an event loop.
 1. Azure IoT Hub and IoT Central using Device Provisioning Service (DPS) or a connection string.
 1. Hardware definitions are supported.
@@ -37,6 +37,7 @@ The goal of the DesktopDevX project is to provide a rapid Azure Sphere prototypi
 There are some important considerations when using this project:
 
 1. The available memory resources on an Azure Sphere device is considerably less that your desktop computer.
+1. You need to think like an embedded developer especially when considering memory allocation.
 1. Only a subset of POSIX APIs are available on Azure Sphere. Check the Azure Sphere SDK Sysroots to understand what is available and code accordingly.
 1. Azure Sphere services such as deferred updates are not available for prototyping with this project
 1. No support for intercore apps.
