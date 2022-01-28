@@ -85,8 +85,18 @@ Follow these steps to install the required packages.
 
 For Windows users, you must clone the project into the WSL2 filesystem. Not the Windows filesystem.
 
-```bash
-git clone --recurse-submodules https://github.com/gloveboxes/Altair8800Linux.git
-```
+1. Clone the repo
+
+    ```bash
+    git clone https://github.com/Azure-Sphere-DevX/DesktopDevX.Examples.git
+    ```
+
+1. Initialise and update the repo submodules
+
+    ```bash
+    git submodule update --init --recursive
+    ```
+
+
 
 
