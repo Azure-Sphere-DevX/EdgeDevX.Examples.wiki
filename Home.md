@@ -27,7 +27,7 @@ The goal of the DesktopDevX project is to provide a rapid Azure Sphere prototypi
 1. DesktopDevX is excellent at application interaction modelling, especially for cloud enabled devices.
 1. The development cycle is fast as you don't need to deploy your application to Azure Sphere to develop and test.
 1. The both the source code and application model are identical on the desktop and device when using AzureSphereDevX.
-1. When usined in conjunction with the Azure Sphere RemoteX client library enables remote access to Azure Sphere Hardware.
+1. When used in conjunction with the Azure Sphere RemoteX client library enables remote access to Azure Sphere Hardware.
 1. Application timing will be consistent for desktop and Azure Sphere versions as timing is driven by an event loop.
 1. Azure IoT Hub and IoT Central using Device Provisioning Service (DPS) or a connection string.
 1. Hardware definitions are supported.
