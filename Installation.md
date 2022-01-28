@@ -94,7 +94,7 @@ For Windows users, you must clone the project into the WSL2 filesystem. Not the 
 1. Initialise and update the repo submodules
 
     ```bash
-    git submodule update --init --recursive
+    cd DesktopDevX.Examples && git submodule update --init --recursive
     ```
 
 
