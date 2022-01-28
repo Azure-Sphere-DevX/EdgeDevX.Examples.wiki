@@ -1,7 +1,5 @@
 # Installing the required libraries and packages
 
-In this unit, you'll install the software required for Azure Sphere development.
-
 The following list outlines the steps you'll need to complete. Be sure to follow the steps for your computer operating system.
 
 1. Install Visual Studio Code.
