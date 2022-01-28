@@ -1,6 +1,10 @@
-# Connecting DesktopDevX apps to Azure IoT Hub and IoT Central
+# Azure IoT Hub and IoT Central configuation
+
+Connecting DesktopDevX apps to Azure IoT Hub and IoT Central.
 
 ## DPS and IoT Central
+
+[az iot central device compute-device-key](https://docs.microsoft.com/en-us/cli/azure/iot/central/device?view=azure-cli-latest#az-iot-central-device-compute-device-key)
 
 ```bash
 az iot central device compute-device-key --pk {primaryKey} --device-id {deviceid}
