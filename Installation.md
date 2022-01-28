@@ -4,9 +4,6 @@ The following list outlines the steps you'll need to complete. Be sure to follow
 
 1. Install Visual Studio Code.
 1. Install the required libraries.
-1. Install and configure Mosquitto MQTT broker.
-1. Clone the Altair Emulator repository.
-1. Build the Altair emulator project.
 
 ## Windows 10 and 11 users
 
@@ -20,9 +17,8 @@ Complete the following steps:
 The Altair project requires the following packages:
 
 1. [libuv](http://docs.libuv.org/en/v1.x/design.html) event loop library.
-1. SSL Development.
-1. [OSSP uuid](http://www.ossp.org/pkg/lib/uuid/)
-1. [Mosquitto](https://mosquitto.org/) MQTT broker.
+1. SSL development library required for the Azure IoT SDK C.
+1. [OSSP uuid](http://www.ossp.org/pkg/lib/uuid/) library required for the Azure IoT SDK C.
 1. C compiler and debugging tools.
 
 ## Windows Subsystem for Linux users
@@ -33,7 +29,7 @@ Follow these steps to install the required packages.
 1. Run the following command to install the required packages
 
     ```bash
-    sudo apt-get install -y libuv1.dev cmake build-essential gdb curl libcurl4-openssl-dev libssl-dev uuid-dev ca-certificates git mosquitto libi2c-dev clang
+    sudo apt-get install -y libuv1.dev cmake build-essential gdb curl libcurl4-openssl-dev libssl-dev uuid-dev ca-certificates git clang
     ```
 
 ## Linux desktop users
@@ -44,7 +40,7 @@ Follow these steps to install the required packages.
 1. Run the following command to install the required packages
 
     ```bash
-    sudo apt-get install -y libuv1.dev cmake build-essential gdb curl libcurl4-openssl-dev libssl-dev uuid-dev ca-certificates git mosquitto libi2c-dev clang
+    sudo apt-get install -y libuv1.dev cmake build-essential gdb curl libcurl4-openssl-dev libssl-dev uuid-dev ca-certificates git clang
     ```
 
 ### macOS users
@@ -67,7 +63,7 @@ Follow these steps to install the required packages.
 1. Run the following command to install the required packages.
 
     ```bash
-    brew install mosquitto libuv openssl ossp-uuid
+    brew installlibuv openssl ossp-uuid
     ```
 
 ## Raspberry Pi users
@@ -76,44 +72,21 @@ Follow these steps to install the required packages.
 1. From the SSH session, run the following command to install the required packages
 
     ```bash
-    sudo apt-get install -y libuv1.dev cmake build-essential gdb curl libcurl4-openssl-dev libssl-dev uuid-dev ca-certificates git mosquitto libi2c-dev clang
+    sudo apt-get install -y libuv1.dev cmake build-essential gdb curl libcurl4-openssl-dev libssl-dev uuid-dev ca-certificates git clang
     ```
 
-### Raspberry Pi Sense HAT support
-
-If you are building the Altair project on a Raspberry Pi with a PI Sense HAT then you need to enable I2C support.
-
-1. Open a Terminal window
-1. Run the following command to start the Raspberry Pi config utility.
-
-    ```bash
-    sudo raspi-config
-    ```
-
-1. Select **Interface options**
-1. Select **I2C**
-1. Select **Yes**
-1. Press <kbd>ENTER</kbd>
-1. Press <kbd>ENTER</kbd>
-1. Select **Finish**
-1. Press <kbd>ENTER</kbd>
-
-## Install optional software packages
-
-The following packages are optional, but recommended if you wish to explore the Altair 8800 emulator source code.
+## Install Visual Studio Code and extensions
 
 1. Install [Visual Studio Code](https://code.visualstudio.com&azure-portal=true).
 1. Install the [Visual Studio Code Remote-WSL extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl&azure-portal=true).
 1. Install the [Visual Studio Code CodeLLDB extension](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb)
 
-### Clone the repository
+## Clone the DesktopDevX.Examples
 
 For Windows users, you must clone the project into the WSL2 filesystem. Not the Windows filesystem.
 
-Use the following command to clone the Altair8800Linux GitHub repository.
-
 ```bash
-git clone --recurse-submodules git clone --recurse-submodules https://github.com/gloveboxes/Altair8800Linux.git
+git clone --recurse-submodules https://github.com/gloveboxes/Altair8800Linux.git
 ```
 
 ### Build the Altair 8800 emulator
