@@ -9,7 +9,6 @@ DesktopDevX and AzureSphereRemoteX development is supported on the following sys
 3. Apple macOS (tested on Intel and Apple Silicon Monterey 12.1)
 4. Raspberry Pi (tested on Raspberry Pi OS 32-bit - Bullseye)
 
-
 ---
 
 ## Azure Sphere DevX Documentation
@@ -43,4 +42,3 @@ There are some important considerations when using this project:
 1. No support for intercore apps.
 1. No IoT Plug and Play support (for now).
 1. No memory tracking usage (for now).
-
