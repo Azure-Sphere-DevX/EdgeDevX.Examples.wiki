@@ -8,8 +8,6 @@ The DesktopDevX supports the AzureSphereDevX Bindings as documented at [AzureSph
 
 [![Introduction to DesktopDevX](media/DesktopDevX.png)](https://youtu.be/J9AeToKDj30)
 
----
-
 ## DesktopDevX goal and limitations
 
 The goal of the DesktopDevX project is to provide a rapid Azure Sphere prototyping experience.

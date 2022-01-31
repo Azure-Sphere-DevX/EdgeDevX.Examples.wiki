@@ -36,26 +36,19 @@ There are six examples in the DesktopDevX.Examples repo:
 1. [hello_world](https://github.com/Azure-Sphere-DevX/DesktopDevX.Examples/tree/main/hello_world):
     - Simple example of using the Azure Sphere RemoteX library. Update the RemoteX.cmake file with the IP address of your Azure Sphere.
 
-## Getting started with the DevX example
+## Getting started with the DesktopDevX examples
 
-1. Start VS Code
-1. If you are using a Linux or macOS computer, then open the DevX folder in the AzureSphereRemoteX.Examples folder.
-1. If you are a Windows user and you cloned the repo into the WSL filesystem, then open the project with using the VS Code Remote WSL extension.
+The following steps assumed you are going to run the **avnet_end_to_end** example.
+
+1. Start Visual Studio Code
+1. If you are using a Linux or macOS computer, then open the **avnet_end_to_end** folder in the DesktopDevX.Examples folder.
+1. If you are a Windows user, then you cloned the repo into the WSL filesystem. Open the project with using the VS Code Remote WSL extension.
 1. If you cloned the repo to a network connected Linux computer (including a Raspberry Pi), open the project using the VS Code Remote SSL extension.
-1. From VS Code, open the **RemoteX.cmake** file, and set the following:
-    1. The Azure Sphere developer board your are using.
-    1. The IP Address of your Azure Sphere device.
-    1. The IoT Hub device connection string.
+1. Open the .vscode/launch.json file and update the **args** property with your IoT DPS or IoT Central config. See [IoT Hub and IoT Central configuration](https://github.com/Azure-Sphere-DevX/DesktopDevX.Examples/wiki/04-IoT-Hub-and-IoT-Central-configuration).
+1. If you plan to extent this application to use AzureSphereRemoteX then refer to [Intro to Azure Sphere RemoteX](https://github.com/Azure-Sphere-DevX/DesktopDevX.Examples/wiki/02-Intro-to-Azure-Sphere-RemoteX).
 1. Press <kbd>F1</kbd>, and select **CMake: Delete Cache and Reconfigure.
 1. Press <kbd>Ctrl+F5</kbd> to start CMake build and run the project with the debugger.
 1. Press <kbd>Shift+F5</kbd> to start CMake build and run the project without the debugger.
-
-### Getting started with the RemoteX example
-
-
-For more information, refer to [Get started with CMake Tools on Linux](https://code.visualstudio.com/docs/cpp/cmake-linux).
-
----
 
 ## References
 

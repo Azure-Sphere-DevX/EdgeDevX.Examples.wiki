@@ -11,8 +11,6 @@ DesktopDevX and [AzureSphereRemoteX](https://github.com/Azure-Sphere-DevX/Deskto
 3. Apple macOS (tested on Intel and Apple Silicon Monterey 12.1)
 4. Raspberry Pi (tested on Raspberry Pi OS 32-bit - Bullseye)
 
----
-
 ## Documentation
 
 Refer to the sidebar of this Wiki for more information.
