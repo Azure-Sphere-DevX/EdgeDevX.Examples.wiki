@@ -44,7 +44,7 @@ The following steps assumed you are going to run the **avnet_end_to_end** exampl
 1. If you are using a Linux or macOS computer, then open the **avnet_end_to_end** folder in the DesktopDevX.Examples folder.
 1. If you are a Windows user, then you cloned the repo into the WSL filesystem. Open the project with using the VS Code Remote WSL extension.
 1. If you cloned the repo to a network connected Linux computer (including a Raspberry Pi), open the project using the VS Code Remote SSL extension.
-1. Open the .vscode/launch.json file and update the **args** property with your IoT DPS or IoT Central config. See [IoT Hub and IoT Central configuration](https://github.com/Azure-Sphere-DevX/DesktopDevX.Examples/wiki/04-IoT-Hub-and-IoT-Central-configuration).
+1. Open the .vscode/launch.json file and update the **args** property with your IoT DPS or IoT Central config. See [IoT Hub and IoT Central configuration](https://github.com/Azure-Sphere-DevX/DesktopDevX.Examples/wiki/04-IoT-Hub-and-IoT-Central-config#run-the-application-from-visual-studio-code).
 1. If you plan to extent this application to use AzureSphereRemoteX then refer to [Intro to Azure Sphere RemoteX](https://github.com/Azure-Sphere-DevX/DesktopDevX.Examples/wiki/02-Intro-to-Azure-Sphere-RemoteX).
 1. Press <kbd>F1</kbd>, and select **CMake: Delete Cache and Reconfigure.
 1. Press <kbd>Ctrl+F5</kbd> to start CMake build and run the project with the debugger.
@@ -74,6 +74,8 @@ The following is an example of running an IoT Hub/Central DesktopDevX applicatio
     ```
 
 1. Run the compiled application.
+
+    See [IoT Hub and IoT Central configuration](https://github.com/Azure-Sphere-DevX/DesktopDevX.Examples/wiki/04-IoT-Hub-and-IoT-Central-config).
 
     ```bash
     ./build/avnet_end_to_end -s "<YOUR_SCOPE_ID>" -d "<YOUR_DEVICE_ID>" -k "<YOUR_DERIVED_DEVICE_KEY>"
