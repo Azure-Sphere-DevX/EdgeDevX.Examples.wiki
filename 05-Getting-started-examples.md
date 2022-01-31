@@ -1,4 +1,4 @@
-# Getting started with Azure Sphere DevX and RemoteX
+# Getting started with Azure Sphere DevX and RemoteX examples
 
 ## Clone the DesktopDevX.Examples
 
