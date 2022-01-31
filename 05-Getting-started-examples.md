@@ -60,7 +60,8 @@ The following is an example of running an IoT Hub/Central DesktopDevX applicatio
     cd avnet_end_to_end && \
     mkdir -p build && \
     cmake -B build && \
-    cmake --build build --config release --target all
+    cmake --build build --config release --target all && \
+    cd ..
     ```
 
     Note, you can optismise the cmake build process by pss in the **jobs** argument with a number that matches the number of CPU cores on your computer. The following example optimises cmake for an 8 core CPU.
