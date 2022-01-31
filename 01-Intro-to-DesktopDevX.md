@@ -4,6 +4,10 @@ DesktopDevX is API compatible with the Azure Sphere DevX APIs. This means with D
 
 The DesktopDevX supports the AzureSphereDevX Bindings as documented at [AzureSphereDevX Library wiki](https://github.com/Azure-Sphere-DevX/AzureSphereDevX.Examples/wiki)
 
+## Video introduction to DesktopDevX
+
+[![Introduction to DesktopDevX](media/DesktopDevX.png)](https://youtu.be/J9AeToKDj30)
+
 ---
 
 ## DesktopDevX goal and limitations
