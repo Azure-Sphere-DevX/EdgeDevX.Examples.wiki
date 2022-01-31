@@ -78,5 +78,8 @@ Follow these steps to install the required packages.
 ## Install Visual Studio Code and extensions
 
 1. Install [Visual Studio Code](https://code.visualstudio.com&azure-portal=true).
-1. Install the [Visual Studio Code Remote-WSL extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl&azure-portal=true).
+1. Install [CMake Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools)
+1. Install [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
 1. Install the [Visual Studio Code CodeLLDB extension](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb)
+1. Install the [Remote-WSL extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl&azure-portal=true) if building solution with Windows Subsystem for Linux.
+1. Install the [Remote-SSH extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh&azure-portal=true) if building solution on a remore Linux device including Raspberry Pi.
