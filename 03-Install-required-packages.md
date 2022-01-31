@@ -21,7 +21,7 @@ The Altair project requires the following packages:
 1. [OSSP uuid](http://www.ossp.org/pkg/lib/uuid/) library required for the Azure IoT SDK C.
 1. C compiler and debugging tools.
 
-## Windows Subsystem for Linux users
+### Windows Subsystem for Linux users
 
 Follow these steps to install the required packages.
 
@@ -32,7 +32,7 @@ Follow these steps to install the required packages.
     sudo apt-get install -y libuv1.dev cmake build-essential gdb curl libcurl4-openssl-dev libssl-dev uuid-dev ca-certificates git clang
     ```
 
-## Linux desktop users
+### Linux desktop users
 
 Follow these steps to install the required packages.
 
@@ -66,7 +66,7 @@ Follow these steps to install the required packages.
     brew installlibuv openssl ossp-uuid
     ```
 
-## Raspberry Pi users
+### Raspberry Pi users
 
 1. From your desktop computer, start an SSH session to your Raspberry Pi.
 1. From the SSH session, run the following command to install the required packages
@@ -80,5 +80,3 @@ Follow these steps to install the required packages.
 1. Install [Visual Studio Code](https://code.visualstudio.com&azure-portal=true).
 1. Install the [Visual Studio Code Remote-WSL extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl&azure-portal=true).
 1. Install the [Visual Studio Code CodeLLDB extension](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb)
-
- ```
