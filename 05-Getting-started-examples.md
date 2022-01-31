@@ -35,6 +35,8 @@ There are six examples in the DesktopDevX.Examples repo:
     - Update the RemoteX.cmake file with the IP address of your Azure Sphere.
 1. [hello_world](https://github.com/Azure-Sphere-DevX/DesktopDevX.Examples/tree/main/hello_world):
     - Simple example of using the Azure Sphere RemoteX library. Update the RemoteX.cmake file with the IP address of your Azure Sphere.
+1. [Altair 8800 Emulator](https://github.com/gloveboxes/Altair8800.Linux)
+    - This is the DesktopDevX implementation of the [Cloud Enabled Altair 8800 on Azure Sphere](https://github.com/AzureSphereCloudEnabledAltair8800/AzureSphereAltair8800) project. The code base for the DesktopDevX version and the Azure Sphere Altair project is 99% the same.
 
 ## Getting started with the DesktopDevX examples
 
