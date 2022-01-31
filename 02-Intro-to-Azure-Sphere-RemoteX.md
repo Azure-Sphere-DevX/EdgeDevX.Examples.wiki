@@ -22,12 +22,11 @@ Follow these steps:
 1. Update the configuration
 1. Save the file
 1. Rebuild the CMake cache.
-    - From Visual Studio Code, press F1, select **Delete Cache and reconfigure.
+    - From Visual Studio Code, press F1, select **Delete Cache and reconfigure**.
 1. Rebuild the project
-    - From Visual Studio Code, press F1, select **Clean Rebuild.
+    - From Visual Studio Code, press F1, select **Clean Rebuild**.
 
 ## RemoteX.cmake example
-
 
 ```cmake
 ##################################################################################################################
