@@ -81,22 +81,4 @@ Follow these steps to install the required packages.
 1. Install the [Visual Studio Code Remote-WSL extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl&azure-portal=true).
 1. Install the [Visual Studio Code CodeLLDB extension](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb)
 
-## Clone the DesktopDevX.Examples
-
-For Windows users, you must clone the project into the WSL2 filesystem. Not the Windows filesystem.
-
-1. Clone the repo
-
-    ```bash
-    git clone https://github.com/Azure-Sphere-DevX/DesktopDevX.Examples.git
-    ```
-
-1. Initialise and update the repo submodules
-
-    ```bash
-    cd DesktopDevX.Examples && git submodule update --init --recursive
-    ```
-
-
-
-
+ ```

@@ -1,8 +1,10 @@
 #Welcome to the DesktopDevX.Examples wiki!
 
+This project is community maintained.
+
 ## Supported systems
 
-DesktopDevX and AzureSphereRemoteX development is supported on the following systems:
+DesktopDevX and [AzureSphereRemoteX](https://github.com/Azure-Sphere-DevX/DesktopDevX.Examples/wiki/03-Azure-Sphere-RemoteX) development is supported on the following systems:
 
 1. Windows with Windows Subsystem for Linux (WSL2)
 2. Linux desktop (tested on Ubuntu 20.04)
@@ -13,7 +15,7 @@ DesktopDevX and AzureSphereRemoteX development is supported on the following sys
 
 ## Azure Sphere DevX Documentation
 
-DesktopDevX is source code compatible with Azure Sphere DevX. This means with DesktopDevX and AzureSphereRemoteX you can build Azure Sphere DevX high-level applications on your desktop and port to Azure Sphere. The main advantage is rapid application development.
+DesktopDevX is API compatible with the Azure Sphere DevX APIs. This means with DesktopDevX and AzureSphereRemoteX you can build Azure Sphere DevX high-level applications on your desktop and port to Azure Sphere. The main advantage is rapid application development.
 
 The DesktopDevX supports the AzureSphereDevX Bindings as documented at [AzureSphereDevX Library wiki](https://github.com/Azure-Sphere-DevX/AzureSphereDevX.Examples/wiki)
 
