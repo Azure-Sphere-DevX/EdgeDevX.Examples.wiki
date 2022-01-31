@@ -27,7 +27,7 @@ Follow the [Create an IoT Central application](https://docs.microsoft.com/en-us/
 ### Create a device key
 
 1. Open a Terminal window on your computer and run the [compute-device-key](https://docs.microsoft.com/en-us/cli/azure/iot/central/device?view=azure-cli-latest#az-iot-central-device-compute-device-key) command to generate a device derived key. Notes.
-    - You will likely be prompted to insrall the azure-iot extension. Select **Y**, and press **Enter**.
+    - You will likely be prompted to insrall the azure-iot extension. Select **Y**, and press <kbd>Enter</kbd>..
     - The primary key is the primary key generated your newly created enrollment group.
     - The device id name is any arbitary/sensible name.
 
@@ -56,7 +56,7 @@ You need to create Azure IoT Hub and Azure DPS services. Follow this [Quickstart
 1. Copy the primary public key to notepad.
 1. Open a Terminal window on your computer and run the following command to generate a device derived key. Notes:
 
-    - You will likely be prompted to insrall the azure-iot extension. Select **Y**, and press **Enter**.
+    - You will likely be prompted to insrall the azure-iot extension. Select **Y**, and press <kbd>Enter</kbd>.
     - The primary key is the primary key generated your newly created enrollment group.
     - The device device id is any arbitary/sensible name.
 
@@ -66,7 +66,9 @@ You need to create Azure IoT Hub and Azure DPS services. Follow this [Quickstart
 
 1. Copy the derived key somewhere safe as you'll need to configure the Visal Studio Code launcher.
 
-## Configure Visual Studio Code launcher
+## Run the application from Visual Studio Code
+
+### Configure Visual Studio Code launcher
 
 You need to pass the Azure IoT DPS or IoT Central and derived device key to your application.
 
@@ -84,14 +86,11 @@ The following steps assume you have opened one of the DesktopDevX.Examples with 
 
     "args": ["-s", "<YOUR_SCOPE_ID>", "-d", "<YOUR_DEVICE_ID>", "-k", "<YOUR_DERIVED_DEVICE_KEY>"],
 1. Save the launch.json file
-
-## Run the application from Visual Studio Code
-
-1. Press F5 to compile and run the application.
+1. Press <kbd>F5</kbd> to compile and run the application.
 
 ## Run the application from the command line
 
-The following is an example of running an IoT Hub/Central DesktopDevX application from the command line.
+The following is an example of running an IoT Hub/Central DesktopDevX application from the command line and appsing in the ID Scope, device id and device derived id.
 
 ```bash
 ./build/avnet_end_to_end -s "<YOUR_SCOPE_ID>" -d "<YOUR_DEVICE_ID>" -k "<YOUR_DERIVED_DEVICE_KEY>"
