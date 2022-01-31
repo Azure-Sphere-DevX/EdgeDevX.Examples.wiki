@@ -23,7 +23,7 @@ There are six examples in the DesktopDevX.Examples repo:
 1. [avnet_end_to_end](https://github.com/Azure-Sphere-DevX/DesktopDevX.Examples/tree/main/avnet_end_to_end):
     - Demonstrates the use of the DesktopDevX library to publishing data, device twins and direct methods to Azure IoT Services.
 1. [avnet_end_to_end_ext](https://github.com/Azure-Sphere-DevX/DesktopDevX.Examples/tree/main/avnet_end_to_end_ext):
-    - Demonstrates the use of the DesktopDevX library in conjunction with the RemoteX library to publishing data, device twins and direct methods to Azure IoT Services. 
+    - Demonstrates the use of the DesktopDevX library in conjunction with the RemoteX library to publishing data, device twins and direct methods to Azure IoT Services.
     - This example uses the RemoteX library to interaction with an Avnet Azure Sphere device across your network to read sensor data.
     - Update the RemoteX.cmake file with the IP address of your Azure Sphere.
 1. [device_twins](https://github.com/Azure-Sphere-DevX/DesktopDevX.Examples/tree/main/device_twins):
@@ -38,7 +38,7 @@ There are six examples in the DesktopDevX.Examples repo:
 
 ## Getting started with the DesktopDevX examples
 
-The following steps assumed you are going to run the **avnet_end_to_end** example.
+The following steps assumed you are going to run the **avnet_end_to_end** example from Visual Studio Code
 
 1. Start Visual Studio Code
 1. If you are using a Linux or macOS computer, then open the **avnet_end_to_end** folder in the DesktopDevX.Examples folder.
@@ -50,8 +50,37 @@ The following steps assumed you are going to run the **avnet_end_to_end** exampl
 1. Press <kbd>Ctrl+F5</kbd> to start CMake build and run the project with the debugger.
 1. Press <kbd>Shift+F5</kbd> to start CMake build and run the project without the debugger.
 
+## Run the application from the command line
+
+The following is an example of running an IoT Hub/Central DesktopDevX application from the command line and appsing in the ID Scope, device id and device derived id.
+
+1. Compile the application.
+
+    ```bash
+    cd avnet_end_to_end && \
+    mkdir -p build && \
+    cmake -B build && \
+    cmake --build build --config release --target all
+    ```
+
+    Note, you can optismise the cmake build process by pss in the **jobs** argument with a number that matches the number of CPU cores on your computer. The following example optimises cmake for an 8 core CPU.
+
+    ```bash
+    cd avnet_end_to_end && \
+    mkdir -p build && \
+    cmake -B build && \
+    cmake --build build --config release --target all -j 8 && \
+    cd ..
+    ```
+
+1. Run the compiled application.
+
+    ```bash
+    ./build/avnet_end_to_end -s "<YOUR_SCOPE_ID>" -d "<YOUR_DEVICE_ID>" -k "<YOUR_DERIVED_DEVICE_KEY>"
+    ```
+
 ## References
 
-* [Installing the azure-iot-sdk-c on Linux](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/devbox_setup.md#linux)
-* [Event loop programming](https://linuxjedi.co.uk/2020/04/28/event-loop-programming-a-different-way-of-thinking)
-* [How to install UV on Linux](https://stackoverflow.com/questions/42175630/how-to-install-libuv-on-ubuntu)
+- [Installing the azure-iot-sdk-c on Linux](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/devbox_setup.md#linux)
+- [Event loop programming](https://linuxjedi.co.uk/2020/04/28/event-loop-programming-a-different-way-of-thinking)
+- [How to install UV on Linux](https://stackoverflow.com/questions/42175630/how-to-install-libuv-on-ubuntu)

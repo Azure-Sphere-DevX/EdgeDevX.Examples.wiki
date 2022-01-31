@@ -86,12 +86,5 @@ The following steps assume you have opened one of the DesktopDevX.Examples with 
 
     "args": ["-s", "<YOUR_SCOPE_ID>", "-d", "<YOUR_DEVICE_ID>", "-k", "<YOUR_DERIVED_DEVICE_KEY>"],
 1. Save the launch.json file
-1. Press <kbd>F5</kbd> to compile and run the application.
 
-## Run the application from the command line
 
-The following is an example of running an IoT Hub/Central DesktopDevX application from the command line and appsing in the ID Scope, device id and device derived id.
-
-```bash
-./build/avnet_end_to_end -s "<YOUR_SCOPE_ID>" -d "<YOUR_DEVICE_ID>" -k "<YOUR_DERIVED_DEVICE_KEY>"
-```
