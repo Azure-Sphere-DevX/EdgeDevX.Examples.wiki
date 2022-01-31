@@ -70,7 +70,7 @@ The following is an example of running an IoT Hub/Central DesktopDevX applicatio
     cd avnet_end_to_end && \
     mkdir -p build && \
     cmake -B build && \
-    cmake --build build --config release --target all -j 8 && \
+    time cmake --build build --config release --target all -j 8 && \
     cd ..
     ```
 
