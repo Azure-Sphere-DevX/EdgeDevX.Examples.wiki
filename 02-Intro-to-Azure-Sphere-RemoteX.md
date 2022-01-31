@@ -11,7 +11,7 @@ The following lists the repos for the two Azure Sphere RemoteX components:
 
 ## Video introduction to Azure Sphere RemoteX
 
-[![ Azure Sphere RemoteX](media/AzureSphereRemoteX.png)](https://youtu.be/jWPutk1xNt8)
+[![Azure Sphere RemoteX](media/AzureSphereRemoteX.png)](https://youtu.be/jWPutk1xNt8)
 
 ## Remote configuration
 
