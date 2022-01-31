@@ -31,3 +31,54 @@ There are some important considerations when using this project:
 1. No support for intercore apps.
 1. No IoT Plug and Play support (for now).
 1. No memory tracking usage (for now).
+
+## Adding DesktopDevX library to your project
+
+You would normally git submodule the DesktopDevX project into your project.
+
+```bash
+git submodule add https://github.com/Azure-Sphere-DevX/DesktopDevX
+
+```
+
+## Referencing DesktopDevX in your project
+
+Open the CMakeLists.txt file and add the following:
+
+```cmake
+################################################################################
+# Following lines required for DesktopDevX
+add_subdirectory("DesktopDevX" desktop_devx)
+target_link_libraries(${PROJECT_NAME} "desktop_devx")
+################################################################################
+```
+
+## DesktopDevX flags
+
+### Enable RemoteX client library
+
+The DesktopDevX repo submodules . If you wish to enable the RemoteX library that is included with DesktopDevX you need to add the folowing variable to your CMakeLists.txt file.
+
+```cmake
+set(ENABLE_DESKTOP_DEVX_REMOTEX ON CACHE  BOOL "ENABLE DesktopDevX RemoteX peripheral support" FORCE )
+```
+
+### Enable RemoteX client library flags
+
+In the DesktopDevX examples repo, RemoteX is configured in the RemoteX.cmake file.
+
+#### Azure Sphere IP Address
+
+This is the address of the Azure Sphere running the [AzureSphereRemoteX.Server](https://github.com/Azure-Sphere-DevX/AzureSphereRemoteX.Server).
+
+```cmake
+add_compile_definitions(AZURE_SPHERE_REMOTEX_IP="192.168.10.117")
+```
+
+#### SPI peripheral performance mode
+
+Enabling this flag will improve performance of SPI peripherals that don't require a response. For example a LED 8x8 Panel.
+
+```cmake
+add_compile_definitions(AZURE_SPHERE_REMOTEX_PERFORMANCE_MODE)
+```
