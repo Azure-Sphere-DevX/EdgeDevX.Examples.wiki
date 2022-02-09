@@ -1,10 +1,10 @@
-# Welcome to the DesktopDevX Examples wiki
+# Welcome to the EdgeDevX Examples wiki
 
 This project is community maintained.
 
 ## Supported systems
 
-DesktopDevX and [AzureSphereRemoteX](https://github.com/Azure-Sphere-DevX/DesktopDevX.Examples/wiki/03-Azure-Sphere-RemoteX) development is supported from the following systems:
+EdgeDevX and [AzureSphereRemoteX](https://github.com/Azure-Sphere-DevX/EdgeDevX.Examples/wiki/03-Azure-Sphere-RemoteX) development is supported from the following systems:
 
 1. Windows with Windows Subsystem for Linux (WSL2)
 2. Linux desktop (tested on Ubuntu 20.04)

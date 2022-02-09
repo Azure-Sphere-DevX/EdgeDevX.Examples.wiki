@@ -1,18 +1,20 @@
-# Introduction to DesktopDevX
+# Introduction to EdgeDevX
 
-DesktopDevX is API compatible with the Azure Sphere DevX APIs. This means with DesktopDevX and AzureSphereRemoteX you can build Azure Sphere DevX high-level applications on your desktop and port to Azure Sphere. The main advantage is rapid application development as well as source code compatibility.
+EdgeDevX is API compatible with the Azure Sphere DevX APIs. This means with EdgeDevX and AzureSphereRemoteX you can build Azure Sphere DevX high-level applications on your desktop and port to Azure Sphere. The main advantage is rapid application development as well as source code compatibility.
 
-The DesktopDevX supports the AzureSphereDevX Bindings as documented at [AzureSphereDevX Library wiki](https://github.com/Azure-Sphere-DevX/AzureSphereDevX.Examples/wiki)
+The EdgeDevX supports the AzureSphereDevX Bindings as documented at [AzureSphereDevX Library wiki](https://github.com/Azure-Sphere-DevX/AzureSphereDevX.Examples/wiki)
 
-## Video introduction to DesktopDevX
+## Video introduction to EdgeDevX
 
-[![Introduction to DesktopDevX](media/DesktopDevX.png)](https://youtu.be/J9AeToKDj30)
+Note. The video refers to the DesktopDevX library. The DesktopDevX library has been renamed to EdgeDevX.
 
-## DesktopDevX goal and limitations
+[![Introduction to EdgeDevX](media/EdgeDevX.png)](https://youtu.be/J9AeToKDj30)
 
-The goal of the DesktopDevX project is to provide a rapid Azure Sphere prototyping experience.
+## EdgeDevX goal and limitations
 
-1. DesktopDevX is excellent at application interaction modelling, especially for cloud enabled devices.
+The goal of the EdgeDevX project is to provide a rapid Azure Sphere prototyping experience.
+
+1. EdgeDevX is excellent at application interaction modelling, especially for cloud enabled devices.
 1. The development cycle is fast as you don't need to deploy your application to Azure Sphere to develop and test.
 1. The both the source code and application model are identical on the desktop and device when using AzureSphereDevX.
 1. When used in conjunction with the Azure Sphere RemoteX client library enables remote access to Azure Sphere Hardware.
@@ -32,40 +34,40 @@ There are some important considerations when using this project:
 1. No IoT Plug and Play support (for now).
 1. No memory tracking usage (for now).
 
-## Adding DesktopDevX library to your project
+## Adding EdgeDevX library to your project
 
-You would normally git submodule the DesktopDevX project into your project.
+You would normally git submodule the EdgeDevX project into your project.
 
 ```bash
-git submodule add https://github.com/Azure-Sphere-DevX/DesktopDevX
+git submodule add https://github.com/Azure-Sphere-DevX/EdgeDevX
 
 ```
 
-## Referencing DesktopDevX in your project
+## Referencing EdgeDevX in your project
 
 Open the CMakeLists.txt file and add the following:
 
 ```cmake
 ################################################################################
-# Following lines required for DesktopDevX
-add_subdirectory("DesktopDevX" desktop_devx)
+# Following lines required for EdgeDevX
+add_subdirectory("EdgeDevX" desktop_devx)
 target_link_libraries(${PROJECT_NAME} "desktop_devx")
 ################################################################################
 ```
 
-## DesktopDevX flags
+## EdgeDevX flags
 
 ### Enable RemoteX client library
 
-The DesktopDevX repo submodules . If you wish to enable the RemoteX library that is included with DesktopDevX you need to add the folowing variable to your CMakeLists.txt file.
+The EdgeDevX repo submodules . If you wish to enable the RemoteX library that is included with EdgeDevX you need to add the folowing variable to your CMakeLists.txt file.
 
 ```cmake
-set(ENABLE_DESKTOP_DEVX_REMOTEX ON CACHE  BOOL "ENABLE DesktopDevX RemoteX peripheral support" FORCE )
+set(ENABLE_DESKTOP_DEVX_REMOTEX ON CACHE  BOOL "ENABLE EdgeDevX RemoteX peripheral support" FORCE )
 ```
 
 ### Enable RemoteX client library flags
 
-In the DesktopDevX examples repo, RemoteX is configured in the RemoteX.cmake file.
+In the EdgeDevX examples repo, RemoteX is configured in the RemoteX.cmake file.
 
 #### Azure Sphere IP Address
 

@@ -1,6 +1,6 @@
 # Azure IoT Hub and IoT Central configuation
 
-Connecting DesktopDevX apps to Azure IoT Hub and IoT Central.
+Connecting EdgeDevX apps to Azure IoT Hub and IoT Central.
 
 ## Install the Azure CLI tools
 
@@ -72,7 +72,7 @@ You need to create Azure IoT Hub and Azure DPS services. Follow this [Quickstart
 
 You need to pass the Azure IoT DPS or IoT Central and derived device key to your application.
 
-The following steps assume you have opened one of the DesktopDevX.Examples with Visual Studio Code.
+The following steps assume you have opened one of the EdgeDevX.Examples with Visual Studio Code.
 
 1. Go to and open the .vscode/launch.json file in VS Code.
 1. Update the [args] json property for the build configuration.
