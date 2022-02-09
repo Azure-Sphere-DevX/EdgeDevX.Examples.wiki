@@ -50,8 +50,8 @@ Open the CMakeLists.txt file and add the following:
 ```cmake
 ################################################################################
 # Following lines required for EdgeDevX
-add_subdirectory("EdgeDevX" desktop_devx)
-target_link_libraries(${PROJECT_NAME} "desktop_devx")
+add_subdirectory("EdgeDevX" edge_devx)
+target_link_libraries(${PROJECT_NAME} "edge_devx")
 ################################################################################
 ```
 
@@ -62,7 +62,7 @@ target_link_libraries(${PROJECT_NAME} "desktop_devx")
 The EdgeDevX repo submodules . If you wish to enable the RemoteX library that is included with EdgeDevX you need to add the folowing variable to your CMakeLists.txt file.
 
 ```cmake
-set(ENABLE_DESKTOP_DEVX_REMOTEX ON CACHE  BOOL "ENABLE EdgeDevX RemoteX peripheral support" FORCE )
+set(ENABLE_EDGE_DEVX_REMOTEX ON CACHE  BOOL "ENABLE EdgeDevX RemoteX peripheral support" FORCE )
 ```
 
 ### Enable RemoteX client library flags
