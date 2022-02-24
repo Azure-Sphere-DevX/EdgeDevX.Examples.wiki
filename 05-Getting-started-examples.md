@@ -52,7 +52,7 @@ The following steps assumed you are going to run the **avnet_end_to_end** exampl
     "args": [ "-s", "ID_SCOPE", "-d", "DEVICE_ID", "-k", "DERIVED_DEVICE_KEY", "-n", "NETWORK_INTERFACE" ],
     ```
 
-    > The network interface argument is optional and declares the network interface with an active internet connection, for example, **eth0**, or **wlan0**. If the network interface is specified then an end to end network connectivity test to http://www.msftconnecttest.com is performed no more that once every 3 minutes. This is in line with the [Networking_GetInterfaceConnectionStatus](https://docs.microsoft.com/en-us/azure-sphere/reference/applibs-reference/applibs-networking/function-networking-getinterfaceconnectionstatus) function.
+    > The network interface argument is optional and declares the network interface with an active internet connection, for example, **eth0**, or **wlan0**. If the network interface is specified then an end to end network connectivity test to [www.msftconnecttest.com](http://www.msftconnecttest.com) is performed no more that once every 3 minutes. This is in line with the [Networking_GetInterfaceConnectionStatus](https://docs.microsoft.com/en-us/azure-sphere/reference/applibs-reference/applibs-networking/function-networking-getinterfaceconnectionstatus) function.
 
     > The network interface is passed to the *dx_azureConnect(&dx_config, dx_config.network_interface, IOT_PLUG_AND_PLAY_MODEL_ID);* function in *InitPeripheralsAndHandlers* function. 
 
