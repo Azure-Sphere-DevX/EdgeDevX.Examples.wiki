@@ -105,6 +105,14 @@ The following is an example of running an IoT Hub/Central EdgeDevX application f
     ./build/avnet_end_to_end -s "<YOUR_SCOPE_ID>" -d "<YOUR_DEVICE_ID>" -k "<YOUR_DERIVED_DEVICE_KEY>" -n "eth0"
     ```
 
+## Network interface tools
+
+You can list the network interfaces on your computer or linux device using the following tool. This will list all the network interfaces on the computer. Look for the adapter with a valid IP address. If you are using WSL then the network interface is **eth0**.
+
+```bash
+ifconfig
+```
+
 ## References
 
 - [Installing the azure-iot-sdk-c on Linux](https://github.com/Azure/azure-iot-sdk-c/blob/master/doc/devbox_setup.md#linux)
