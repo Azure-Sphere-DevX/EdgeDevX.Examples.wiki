@@ -10,7 +10,7 @@ For Windows users, you must clone the project into the WSL2 filesystem. Not the 
     git clone https://github.com/Azure-Sphere-DevX/EdgeDevX.Examples.git
     ```
 
-1. Initialise and update the repo submodules
+1. Initialize and update the repo submodules
 
     ```bash
     cd EdgeDevX.Examples && git submodule update --init --recursive
@@ -82,6 +82,16 @@ The following is an example of running an IoT Hub/Central EdgeDevX application f
 
     ```bash
     ./build/avnet_end_to_end -s "<YOUR_SCOPE_ID>" -d "<YOUR_DEVICE_ID>" -k "<YOUR_DERIVED_DEVICE_KEY>"
+    ```
+
+1. Specifying the network interface
+
+    Optionally, you can also specify the network interface that connects to the internet, for example, **eth0**. If the network interface is specified then an end to end network connectivity test to http://www.msftconnecttest.com is performed no more that once every 3 minutes. This is in line with the [Networking_GetInterfaceConnectionStatus](https://docs.microsoft.com/en-us/azure-sphere/reference/applibs-reference/applibs-networking/function-networking-getinterfaceconnectionstatus) function.
+
+    The following example specifies **eth0** as the active internet connection.
+
+    ```bash
+    ./build/avnet_end_to_end -s "<YOUR_SCOPE_ID>" -d "<YOUR_DEVICE_ID>" -k "<YOUR_DERIVED_DEVICE_KEY>" -n "eth0"
     ```
 
 ## References
