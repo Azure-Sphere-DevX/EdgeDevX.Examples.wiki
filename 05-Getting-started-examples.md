@@ -52,7 +52,7 @@ The following steps assumed you are going to run the **avnet_end_to_end** exampl
     "args": [ "-s", "ID_SCOPE", "-d", "DEVICE_ID", "-k", "DERIVED_DEVICE_KEY", "-n", "NETWORK_INTERFACE" ],
     ```
 
-    > The network interface argument is optional and declares the interface with an active internet connection, for example, **eth0**, or **wlan0**. If the network interface is specified then an end to end network connectivity test to http://www.msftconnecttest.com is performed no more that once every 3 minutes. This is in line with the [Networking_GetInterfaceConnectionStatus](https://docs.microsoft.com/en-us/azure-sphere/reference/applibs-reference/applibs-networking/function-networking-getinterfaceconnectionstatus) function.
+    > The network interface argument is optional and declares the network interface with an active internet connection, for example, **eth0**, or **wlan0**. If the network interface is specified then an end to end network connectivity test to http://www.msftconnecttest.com is performed no more that once every 3 minutes. This is in line with the [Networking_GetInterfaceConnectionStatus](https://docs.microsoft.com/en-us/azure-sphere/reference/applibs-reference/applibs-networking/function-networking-getinterfaceconnectionstatus) function.
 
 1. If you plan to extent this application to use AzureSphereRemoteX then refer to [Intro to Azure Sphere RemoteX](https://github.com/Azure-Sphere-DevX/EdgeDevX.Examples/wiki/02-Intro-to-Azure-Sphere-RemoteX).
 1. Press <kbd>F1</kbd>, and select **CMake: Delete Cache and Reconfigure**.
@@ -93,7 +93,7 @@ The following is an example of running an IoT Hub/Central EdgeDevX application f
 
 1. Specifying the network interface
 
-    Optionally, you can also specify the network interface that connects to the internet, for example, **eth0**. If the network interface is specified then an end to end network connectivity test to http://www.msftconnecttest.com is performed no more that once every 3 minutes. This is in line with the [Networking_GetInterfaceConnectionStatus](https://docs.microsoft.com/en-us/azure-sphere/reference/applibs-reference/applibs-networking/function-networking-getinterfaceconnectionstatus) function.
+    The network interface argument is optional and declares the network interface with an active internet connection, for example, **eth0**, or **wlan0**. If the network interface is specified then an end to end network connectivity test to http://www.msftconnecttest.com is performed no more that once every 3 minutes. This is in line with the [Networking_GetInterfaceConnectionStatus](https://docs.microsoft.com/en-us/azure-sphere/reference/applibs-reference/applibs-networking/function-networking-getinterfaceconnectionstatus) function.
 
     The following example specifies **eth0** as the active internet connection.
 
