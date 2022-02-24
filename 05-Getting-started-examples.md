@@ -86,7 +86,7 @@ The following is an example of running an IoT Hub/Central EdgeDevX application f
     See [IoT Hub and IoT Central configuration](https://github.com/Azure-Sphere-DevX/EdgeDevX.Examples/wiki/04-IoT-Hub-and-IoT-Central-config).
 
     ```bash
-    ./build/avnet_end_to_end -s "<YOUR_SCOPE_ID>" -d "<YOUR_DEVICE_ID>" -k "<YOUR_DERIVED_DEVICE_KEY>"
+    ./build/avnet_end_to_end -s "<YOUR_ID_SCOPE>" -d "<YOUR_DEVICE_ID>" -k "<YOUR_DERIVED_DEVICE_KEY>"
     ```
 
 1. Specifying the network interface
