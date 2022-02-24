@@ -53,8 +53,8 @@ The following steps assumed you are going to run the **avnet_end_to_end** exampl
     ```
 
 1. If you plan to extent this application to use AzureSphereRemoteX then refer to [Intro to Azure Sphere RemoteX](https://github.com/Azure-Sphere-DevX/EdgeDevX.Examples/wiki/02-Intro-to-Azure-Sphere-RemoteX).
-1. Press <kbd>F1</kbd>, and select **CMake: Delete Cache and Reconfigure.
-1. Press <kbd>Ctrl+F5</kbd> to start CMake build and run the project with the debugger.
+1. Press <kbd>F1</kbd>, and select **CMake: Delete Cache and Reconfigure**.
+1. Press <kbd>F5</kbd> to start CMake build and run the project with the debugger.
 1. Press <kbd>Shift+F5</kbd> to start CMake build and run the project without the debugger.
 
 ## Run the application from the command line
