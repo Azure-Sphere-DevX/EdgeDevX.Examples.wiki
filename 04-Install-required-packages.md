@@ -16,7 +16,7 @@ Complete the following steps:
 
 The Altair project requires the following packages:
 
-1. [libuv](http://docs.libuv.org/en/v1.x/design.html) event loop library.
+1. [libevent](https://libevent.org/) event loop library.
 1. SSL development library required for the Azure IoT SDK C.
 1. [OSSP uuid](http://www.ossp.org/pkg/lib/uuid/) library required for the Azure IoT SDK C.
 1. C compiler and debugging tools.
@@ -29,7 +29,7 @@ Follow these steps to install the required packages.
 1. Run the following command to install the required packages
 
     ```bash
-    sudo apt-get install -y libuv1.dev cmake build-essential gdb curl libcurl4-openssl-dev libssl-dev uuid-dev ca-certificates git clang
+    sudo apt-get install -y libevent-dev cmake build-essential gdb curl libcurl4-openssl-dev libssl-dev uuid-dev ca-certificates git clang
     ```
 
 ### Linux desktop users
@@ -40,7 +40,7 @@ Follow these steps to install the required packages.
 1. Run the following command to install the required packages
 
     ```bash
-    sudo apt-get install -y libuv1.dev cmake build-essential gdb curl libcurl4-openssl-dev libssl-dev uuid-dev ca-certificates git clang
+    sudo apt-get install -y libevent-dev cmake build-essential gdb curl libcurl4-openssl-dev libssl-dev uuid-dev ca-certificates git clang
     ```
 
 ### macOS users
@@ -63,7 +63,7 @@ Follow these steps to install the required packages.
 1. Run the following command to install the required packages.
 
     ```bash
-    brew installlibuv openssl ossp-uuid
+    brew install libevent openssl ossp-uuid
     ```
 
 ### Raspberry Pi users
@@ -72,7 +72,7 @@ Follow these steps to install the required packages.
 1. From the SSH session, run the following command to install the required packages
 
     ```bash
-    sudo apt-get install -y libuv1.dev cmake build-essential gdb curl libcurl4-openssl-dev libssl-dev uuid-dev ca-certificates git clang
+    sudo apt-get install -y libevent-dev cmake build-essential gdb curl libcurl4-openssl-dev libssl-dev uuid-dev ca-certificates git clang
     ```
 
 ## Install Visual Studio Code and extensions
