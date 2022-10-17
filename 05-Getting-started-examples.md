@@ -33,6 +33,8 @@ There are six examples in the EdgeDevX.Examples repo:
 1. [environment_logger](https://github.com/Azure-Sphere-DevX/EdgeDevX.Examples/tree/main/environment_logger):
     - RemoteX example demonstrating Azure Sphere remote peripheral access to an 8x8 LED panel, reading sensr data from an Avent Azure Sphere dev board and logging data to mutable storage.
     - Update the RemoteX.cmake file with the IP address of your Azure Sphere.
+1. [GPIO on Linux](https://github.com/Azure-Sphere-DevX/EdgeDevX.Examples/tree/main/gpio_on_linux):
+    - Demostrates using GPIO on Linux.
 1. [hello_world](https://github.com/Azure-Sphere-DevX/EdgeDevX.Examples/tree/main/hello_world):
     - Simple example of using the Azure Sphere RemoteX library. Update the RemoteX.cmake file with the IP address of your Azure Sphere.
 1. [Altair 8800 Emulator](https://github.com/gloveboxes/Altair8800.Linux)
