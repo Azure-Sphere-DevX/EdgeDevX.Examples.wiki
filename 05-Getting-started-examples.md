@@ -20,6 +20,8 @@ For Windows users, you must clone the project into the WSL2 filesystem. Not the 
 
 There are six examples in the EdgeDevX.Examples repo:
 
+1. [simple_publish](https://github.com/Azure-Sphere-DevX/EdgeDevX.Examples/tree/main/simple_publish):
+    - Demonstrates simple publish message to Azure IoT Hub or IoT Central.
 1. [avnet_end_to_end](https://github.com/Azure-Sphere-DevX/EdgeDevX.Examples/tree/main/avnet_end_to_end):
     - Demonstrates the use of the EdgeDevX library to publishing data, device twins and direct methods to Azure IoT Services.
 1. [avnet_end_to_end_ext](https://github.com/Azure-Sphere-DevX/EdgeDevX.Examples/tree/main/avnet_end_to_end_ext):
