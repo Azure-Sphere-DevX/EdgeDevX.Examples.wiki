@@ -40,7 +40,7 @@ There are six examples in the EdgeDevX.Examples repo:
 1. [hello_world](https://github.com/Azure-Sphere-DevX/EdgeDevX.Examples/tree/main/hello_world):
     - Simple example of using the Azure Sphere RemoteX library. Update the RemoteX.cmake file with the IP address of your Azure Sphere.
 1. [Altair 8800 Emulator](https://gloveboxes.github.io/altair_8800_docs)
-    - This is the EdgeDevX implementation of the [Cloud Enabled Altair 8800 on Azure Sphere](https://github.com/AzureSphereCloudEnabledAltair8800/AzureSphereAltair8800) project. The code base for the EdgeDevX version and the Azure Sphere Altair project is 99% the same.
+    - This is the EdgeDevX implementation of the [Cloud Enabled Altair 8800 on Azure Sphere](https://gloveboxes.github.io/altair_8800_docs/) project. The code base for the EdgeDevX version and the Azure Sphere Altair project is 99% the same.
 
 ## Getting started with the EdgeDevX examples
 
