@@ -39,6 +39,8 @@ There are six examples in the EdgeDevX.Examples repo:
     - Demostrates using GPIO on Linux.
 1. [hello_world](https://github.com/Azure-Sphere-DevX/EdgeDevX.Examples/tree/main/hello_world):
     - Simple example of using the Azure Sphere RemoteX library. Update the RemoteX.cmake file with the IP address of your Azure Sphere.
+1. [openai_functions](https://github.com/Azure-Sphere-DevX/EdgeDevX.Examples/tree/main/openai_functions):
+    - Build a conversational intelligent edge device with OpenAI Functions.
 1. [Altair 8800 Emulator](https://gloveboxes.github.io/altair_8800_docs)
     - This is the EdgeDevX implementation of the [Cloud Enabled Altair 8800 on Azure Sphere](https://gloveboxes.github.io/altair_8800_docs/) project. The code base for the EdgeDevX version and the Azure Sphere Altair project is 99% the same.
 
