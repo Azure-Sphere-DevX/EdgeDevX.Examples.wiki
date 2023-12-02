@@ -16,6 +16,11 @@ For Windows users, you must clone the project into the WSL2 filesystem. Not the 
     cd EdgeDevX.Examples && git submodule update --init --recursive
    ```
 
+## Building samples on macOS and Linux
+
+1. On macOS, build with the Clang compiler.
+1. On Linux, build with the GCC compiler.
+
 ## Samples
 
 There are six examples in the EdgeDevX.Examples repo:
